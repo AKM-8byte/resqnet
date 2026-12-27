@@ -1,6 +1,7 @@
 {
   "name": "resqnet",
   "version": "1.0.0",
+  "license": "MIT",
   "private": true,
   "description": "RESQNET — offline-first disaster response & emergency coordination platform",
   "type": "module",
