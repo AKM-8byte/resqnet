@@ -27,6 +27,8 @@ working with no internet at all.
 12. [Project structure](#project-structure)
 13. [Limitations](#limitations)
 14. [Future improvements](#future-improvements)
+15. [Contributing](#contributing)
+16. [Licence](#licence)
 
 Further documentation: [Architecture](docs/ARCHITECTURE.md) · [Database & ER diagram](docs/DATABASE.md) ·
 [REST API](docs/API.md)
@@ -361,3 +363,11 @@ Other limitations:
   assessment from photos, drone imagery.
 - Push notifications for critical alerts, photo attachments on reports, multilingual UI (Tamil, Hindi…),
   offline vector maps, end-to-end encryption of on-device family data with a PIN.
+
+## Contributing
+
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for setup, checks and beginner-friendly issues.
+
+## Licence
+
+Released under the [MIT License](LICENSE).
